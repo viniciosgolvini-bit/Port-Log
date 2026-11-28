@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio de Engenharia Logística & Supply Chain</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+    header h1 { font-size: 2rem; margin-bottom: 8px; color: #38bdf8; }
+    header p { color: #94a3b8; font-size: 1.05rem; max-width: 650px; margin: 0 auto; }
+    .tags {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .tag {
+      background: rgba(56, 189, 248, 0.12);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: #38bdf8; }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #34d399;
+      margin-bottom: 8px;
+    }
+    .card h2 { font-size: 1.25rem; margin-bottom: 10px; color: #ffffff; }
+    .card p { font-size: 0.92rem; color: #cbd5e1; margin-bottom: 20px; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: #0284c7;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 16px;
+      border-radius: 10px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #0369a1; }
+    footer {
+      text-align: center;
+      margin-top: 48px;
+      color: #64748b;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1> Vinicios Oliveira </h1>
+      <p>Portfólio de Sistemas Analíticos, Simuladores de Custos e Tomada de Decisão em Logística &amp; Supply Chain</p>
+      <div class="tags">
+        <span class="tag">Tecnólogo em Logística</span>
+        <span class="tag">SAP &amp; TOTVS</span>
+        <span class="tag">Power BI &amp; Excel Avançado</span>
+        <span class="tag">WMS &amp; Operações CD</span>
+      </div>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div>
+          <span class="badge">Distribuição &amp; Operações</span>
+          <h2>OpsOptimizer — Frota &amp; Produção Híbrida</h2>
+          <p>Simulador de ponto de equilíbrio (break-even) entre frota própria e terceirizada, análise de Make or Buy com autonomia operacional e alocação de IA em rotinas logísticas.</p>
+        </div>
+        <a href="ops-optimizer.html" class="btn">Abrir Simulador &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Comércio Exterior</span>
+          <h2>GlobalTrade OS — Mini-Siscomex &amp; Landed Cost</h2>
+          <p>Análise regulatória (DUIMP, Incoterms 2020, órgãos anuentes), cálculo tributário em cascata (II, IPI, PIS/COFINS, ICMS, Drawback) e comparativo de fornecedores internacionais.</p>
+        </div>
+        <a href="global-trade.html" class="btn">Abrir Simulador &rarr;</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="badge">Economia Circular &amp; ESG</span>
+          <h2>CircularOps — Logística Reversa &amp; ACV</h2>
+          <p>Painel de indicadores reversos (ID, IMR, IMVE), mineração urbana de metais críticos, análise de Pareto por causa raiz e simulação preditiva de redução de CO₂.</p>
+        </div>
+        <a href="circular-ops.html" class="btn">Abrir Simulador &rarr;</a>
+      </article>
+    </main>
+
+    <footer>
+      <p>Desenvolvido para aplicação prática de engenharia logística • Contato: [Seu E-mail] | [Seu LinkedIn]</p>
+    </footer>
+  </div>
+</body>
+</html>
